@@ -1,0 +1,12 @@
+{
+  "model": "SVM",
+  "cv_akurasi": 0.9422,
+  "cv_f1_macro": 0.9173,
+  "cv_f1_std": 0.027,
+  "uji_akurasi": 0.9417,
+  "uji_precision_macro": 0.9386,
+  "uji_recall_macro": 0.8979,
+  "uji_f1_macro": 0.916,
+  "uji_recall_keluhan": 0.9818,
+  "uji_recall_bukan_keluhan": 0.814
+}

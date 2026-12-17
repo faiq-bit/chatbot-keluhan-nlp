@@ -1,0 +1,12 @@
+               precision    recall  f1-score   support
+
+      keluhan     0.9273    0.9781    0.9520       274
+bukan_keluhan     0.9155    0.7558    0.8280        86
+
+     accuracy                         0.9250       360
+    macro avg     0.9214    0.8670    0.8900       360
+ weighted avg     0.9245    0.9250    0.9224       360
+
+Confusion matrix (baris = label asli, kolom = prediksi) ['keluhan', 'bukan_keluhan']:
+[[268   6]
+ [ 21  65]]
